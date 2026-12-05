@@ -1,5 +1,7 @@
 # DriftBandit: when should an allocator forget?
 
+The [research scripts](scripts/) include synthetic experiments, historical backtests and robustness checks. For an empirical run, install the `data` extra, run `python scripts/fetch_data.py`, then `python scripts/run_backtest.py --data data/prices_fresh.csv`. The [data notes](data/README.md) describe the original study universe.
+
 Suppose six strategies give you a weekly return. Should you keep an equal allocation, put more capital behind the strongest history, or discount old observations because the market changes? This research project compares those choices using Bayesian bandits, common baselines and walk-forward evaluation.
 
 In the [saved historical comparison](results/policy-summary.csv), the undiscounted Thompson sampler had a Sharpe of about **1.02**, the discounted variant **0.97**, and equal weighting **0.83**. Forgetting more was not automatically better. These are sample results on a small, survivorship-biased universe of US stocks, not evidence of live returns.

@@ -1,0 +1,12 @@
+line-length = 150
+target-version = "py310"
+# the notebook is deliberately compact (semicolons, grouped imports); docs and reports hold no code
+extend-exclude = ["notebooks", "docs", "reports"]
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+ignore = ["E741", "B008", "B905", "UP007", "UP035", "UP006"]
+
+[lint.per-file-ignores]
+"tests/*" = ["E731"]
+"scripts/*" = ["E402"]

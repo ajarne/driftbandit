@@ -1,0 +1,13 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+pytest>=7
+pytest-cov
+ruff>=0.4
+# optional: fresh data download
+yfinance>=0.2
+# optional: notebook
+nbformat
+nbconvert
+ipykernel
